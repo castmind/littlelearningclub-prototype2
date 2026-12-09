@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffaf3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Little Learning Club</title>
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script type="module" src="browser.js"></script>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <button id="home" class="brand" type="button"><span aria-hidden="true">✿</span> Little Learning Club</button>
+    <button id="sound" class="utility" type="button" aria-pressed="true"><span aria-hidden="true">🔊</span> <span>Voice on</span></button>
+  </header>
+  <main id="app" data-prompt=""><!-- home --><noscript>Turn on JavaScript to play.</noscript></main>
+</div>
+<p id="announcement" class="visually-hidden" role="status"></p>
+<p id="load-error" class="load-error" role="alert" hidden></p>
+<audio id="narrator" preload="none"></audio>
+</body>
+</html>

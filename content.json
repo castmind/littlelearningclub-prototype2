@@ -1,0 +1,704 @@
+{
+  "activities": [
+    {
+      "id": "sounds",
+      "title": "Sound Safari",
+      "subject": "Reading",
+      "detail": "Find the first sound",
+      "icon": "🐝",
+      "theme": "peach",
+      "rounds": [
+        {
+          "prompt": "Which picture starts like sun?",
+          "picture": "☀️",
+          "options": [
+            {
+              "icon": "🐝",
+              "label": "Bee"
+            },
+            {
+              "icon": "🧦",
+              "label": "Sock"
+            },
+            {
+              "icon": "🌙",
+              "label": "Moon"
+            }
+          ],
+          "answer": 1,
+          "hint": "Say sun and sock slowly. Listen to the first sound."
+        },
+        {
+          "prompt": "Which picture starts like moon?",
+          "picture": "🌙",
+          "options": [
+            {
+              "icon": "🐭",
+              "label": "Mouse"
+            },
+            {
+              "icon": "🐱",
+              "label": "Cat"
+            },
+            {
+              "icon": "🐶",
+              "label": "Dog"
+            }
+          ],
+          "answer": 0,
+          "hint": "Listen to moon and mouse. They start the same way."
+        },
+        {
+          "prompt": "Which picture starts like fish?",
+          "picture": "🐟",
+          "options": [
+            {
+              "icon": "🚌",
+              "label": "Bus"
+            },
+            {
+              "icon": "🦆",
+              "label": "Duck"
+            },
+            {
+              "icon": "🦊",
+              "label": "Fox"
+            }
+          ],
+          "answer": 2,
+          "hint": "Stretch the first sound in fish and fox."
+        },
+        {
+          "prompt": "Find the word cat.",
+          "picture": "🐱",
+          "options": [
+            {
+              "label": "cap"
+            },
+            {
+              "label": "cat"
+            },
+            {
+              "label": "mat"
+            }
+          ],
+          "answer": 1,
+          "hint": "Cat starts like cup and ends like hat."
+        },
+        {
+          "prompt": "Find the word sun.",
+          "picture": "☀️",
+          "options": [
+            {
+              "label": "sun"
+            },
+            {
+              "label": "sit"
+            },
+            {
+              "label": "run"
+            }
+          ],
+          "answer": 0,
+          "hint": "Sun starts like sock and ends like run."
+        }
+      ],
+      "kind": "quiz"
+    },
+    {
+      "id": "trace",
+      "title": "Trace & Draw",
+      "subject": "Writing",
+      "detail": "Follow the dotted letters",
+      "icon": "✏️",
+      "theme": "lilac",
+      "kind": "trace",
+      "rounds": [
+        {
+          "name": "A",
+          "strokes": [
+            [
+              [
+                45,
+                144
+              ],
+              [
+                85,
+                45
+              ]
+            ],
+            [
+              [
+                85,
+                45
+              ],
+              [
+                125,
+                144
+              ]
+            ],
+            [
+              [
+                62,
+                105
+              ],
+              [
+                108,
+                105
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "L",
+          "strokes": [
+            [
+              [
+                56,
+                44
+              ],
+              [
+                56,
+                144
+              ]
+            ],
+            [
+              [
+                56,
+                144
+              ],
+              [
+                120,
+                144
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "U",
+          "strokes": [
+            [
+              [
+                49,
+                46
+              ],
+              [
+                49,
+                112
+              ],
+              [
+                54,
+                129
+              ],
+              [
+                65,
+                139
+              ],
+              [
+                85,
+                143
+              ],
+              [
+                105,
+                139
+              ],
+              [
+                116,
+                129
+              ],
+              [
+                121,
+                112
+              ],
+              [
+                121,
+                46
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "N",
+          "strokes": [
+            [
+              [
+                49,
+                144
+              ],
+              [
+                49,
+                46
+              ]
+            ],
+            [
+              [
+                49,
+                46
+              ],
+              [
+                121,
+                144
+              ]
+            ],
+            [
+              [
+                121,
+                144
+              ],
+              [
+                121,
+                46
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Number Garden",
+      "subject": "Math",
+      "detail": "Count, add, and find patterns",
+      "icon": "🌷",
+      "theme": "lemon",
+      "rounds": [
+        {
+          "prompt": "Count the berries. How many?",
+          "picture": "🫐 🫐 🫐 🫐 🫐 🫐",
+          "options": [
+            {
+              "label": "5"
+            },
+            {
+              "label": "7"
+            },
+            {
+              "label": "6"
+            }
+          ],
+          "answer": 2,
+          "hint": "Touch and count each berry one time."
+        },
+        {
+          "prompt": "What number comes after 14?",
+          "picture": "12   13   14   ?",
+          "options": [
+            {
+              "label": "15"
+            },
+            {
+              "label": "16"
+            },
+            {
+              "label": "13"
+            }
+          ],
+          "answer": 0,
+          "hint": "Count with me. Twelve, thirteen, fourteen, fifteen."
+        },
+        {
+          "prompt": "Two apples and one more. How many altogether?",
+          "picture": "🍎 🍎  +  🍎",
+          "options": [
+            {
+              "label": "2"
+            },
+            {
+              "label": "3"
+            },
+            {
+              "label": "4"
+            }
+          ],
+          "answer": 1,
+          "hint": "Hold up two fingers, then add one more."
+        },
+        {
+          "prompt": "What comes next in the pattern?",
+          "picture": "🍓 🍋 🍋   🍓 🍋 ?",
+          "options": [
+            {
+              "icon": "🍓",
+              "label": "Strawberry"
+            },
+            {
+              "icon": "🍌",
+              "label": "Banana"
+            },
+            {
+              "icon": "🍋",
+              "label": "Lemon"
+            }
+          ],
+          "answer": 2,
+          "hint": "Say it with me. Strawberry, lemon, lemon. Strawberry, lemon…"
+        },
+        {
+          "prompt": "Which number finishes our count to 20?",
+          "picture": "17   18   19   ?",
+          "options": [
+            {
+              "label": "18"
+            },
+            {
+              "label": "20"
+            },
+            {
+              "label": "21"
+            }
+          ],
+          "answer": 1,
+          "hint": "Count with me. Seventeen, eighteen, nineteen, twenty."
+        },
+        {
+          "prompt": "Three stars and two more. How many altogether?",
+          "picture": "⭐ ⭐ ⭐  +  ⭐ ⭐",
+          "options": [
+            {
+              "label": "5"
+            },
+            {
+              "label": "4"
+            },
+            {
+              "label": "6"
+            }
+          ],
+          "answer": 0,
+          "hint": "Try three fingers on one hand and two on the other."
+        }
+      ],
+      "kind": "quiz"
+    },
+    {
+      "id": "spanish",
+      "title": "Hola, Friend!",
+      "subject": "Spanish",
+      "detail": "Listen and say new words",
+      "icon": "💬",
+      "theme": "mint",
+      "rounds": [
+        {
+          "word": "Hola",
+          "meaning": "Hello",
+          "picture": "👋",
+          "prompt": "Listen, then say it with me. Hello in Spanish is hola."
+        },
+        {
+          "word": "Rojo",
+          "meaning": "Red",
+          "picture": "🔴",
+          "prompt": "Listen, then say it with me. Red in Spanish is rojo.",
+          "options": [
+            {
+              "icon": "🟡",
+              "label": "Yellow"
+            },
+            {
+              "icon": "🔴",
+              "label": "Red"
+            },
+            {
+              "icon": "🔵",
+              "label": "Blue"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "word": "Azul",
+          "meaning": "Blue",
+          "picture": "🔵",
+          "prompt": "Listen, then say it with me. Blue in Spanish is azul.",
+          "options": [
+            {
+              "icon": "🔵",
+              "label": "Blue"
+            },
+            {
+              "icon": "🔴",
+              "label": "Red"
+            },
+            {
+              "icon": "🟡",
+              "label": "Yellow"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "word": "Amarillo",
+          "meaning": "Yellow",
+          "picture": "🟡",
+          "prompt": "Listen, then say it with me. Yellow in Spanish is amarillo.",
+          "options": [
+            {
+              "icon": "🔴",
+              "label": "Red"
+            },
+            {
+              "icon": "🔵",
+              "label": "Blue"
+            },
+            {
+              "icon": "🟡",
+              "label": "Yellow"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "word": "Gracias",
+          "meaning": "Thank you",
+          "picture": "💛",
+          "prompt": "Listen, then say it with me. Thank you in Spanish is gracias."
+        }
+      ],
+      "kind": "spanish"
+    },
+    {
+      "id": "music",
+      "title": "Make Music",
+      "subject": "Music",
+      "detail": "Tap beats and hear high and low",
+      "icon": "🥁",
+      "theme": "sky",
+      "kind": "music",
+      "rounds": [
+        {
+          "beats": 3,
+          "prompt": "Listen to the three steady beats. Then tap the drum three times."
+        },
+        {
+          "notes": [
+            523.25,
+            261.63
+          ],
+          "answer": 0,
+          "feedback": "That is the higher note.",
+          "prompt": "Listen to the two notes. Which one sounds higher?"
+        },
+        {
+          "notes": [
+            659.25,
+            392
+          ],
+          "answer": 1,
+          "feedback": "That is the lower note.",
+          "prompt": "Listen to the two notes. Which one sounds lower?"
+        },
+        {
+          "beats": 4,
+          "prompt": "Listen to the four steady beats. Then tap the drum four times."
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Wonder Walk",
+      "subject": "Our world",
+      "detail": "Explore animals and weather",
+      "icon": "🐞",
+      "theme": "pink",
+      "rounds": [
+        {
+          "prompt": "Where does a fish live?",
+          "picture": "🐟",
+          "options": [
+            {
+              "icon": "🌳",
+              "label": "Tree"
+            },
+            {
+              "icon": "🌊",
+              "label": "Water"
+            },
+            {
+              "icon": "🏠",
+              "label": "House"
+            }
+          ],
+          "answer": 1,
+          "hint": "Think about where a fish can swim."
+        },
+        {
+          "prompt": "What can you use to stay dry in the rain?",
+          "picture": "🌧️",
+          "options": [
+            {
+              "icon": "☂️",
+              "label": "Umbrella"
+            },
+            {
+              "icon": "🕶️",
+              "label": "Glasses"
+            },
+            {
+              "icon": "🧤",
+              "label": "Gloves"
+            }
+          ],
+          "answer": 0,
+          "hint": "What could you hold over your head to block the rain?"
+        },
+        {
+          "prompt": "What helps a plant grow?",
+          "picture": "🌱",
+          "options": [
+            {
+              "icon": "🧸",
+              "label": "Teddy bear"
+            },
+            {
+              "icon": "🧦",
+              "label": "Sock"
+            },
+            {
+              "icon": "💧",
+              "label": "Water"
+            }
+          ],
+          "answer": 2,
+          "hint": "Think about what you pour on a plant."
+        },
+        {
+          "prompt": "Which animal hatches from an egg?",
+          "picture": "🥚",
+          "options": [
+            {
+              "icon": "🐶",
+              "label": "Puppy"
+            },
+            {
+              "icon": "🐥",
+              "label": "Chick"
+            },
+            {
+              "icon": "🐱",
+              "label": "Kitten"
+            }
+          ],
+          "answer": 1,
+          "hint": "Think of the baby bird that goes peep, peep."
+        },
+        {
+          "prompt": "What could you wear to keep warm in the snow?",
+          "picture": "❄️",
+          "options": [
+            {
+              "icon": "🧥",
+              "label": "Coat"
+            },
+            {
+              "icon": "🩴",
+              "label": "Sandals"
+            },
+            {
+              "icon": "🩱",
+              "label": "Swimsuit"
+            }
+          ],
+          "answer": 0,
+          "hint": "Look for something warm with long sleeves."
+        }
+      ],
+      "kind": "quiz"
+    }
+  ],
+  "voiceLines": {
+    "greeting": "Choose a game to play.",
+    "retry": "Try one more time.",
+    "correct": "You found it!",
+    "traceCorrect": "You traced the letter!",
+    "traceHint": "Start at the colored dot and follow the dotted line.",
+    "done": "You did it! Pick another game, or play this one again.",
+    "spanishFind": "Can you find that color?",
+    "spanishIntro": "Listen, then say the word with me.",
+    "high": "That is the higher note.",
+    "low": "That is the lower note.",
+    "tapDone": "You played every beat!"
+  },
+  "narration": {
+    "Try one more time.": "cb2e860c2aac",
+    "You found it!": "70c4bed98a5e",
+    "You traced the letter!": "a12777826210",
+    "Start at the colored dot and follow the dotted line.": "dab2fd5733e8",
+    "You did it! Pick another game, or play this one again.": "0afc0b03e941",
+    "Can you find that color?": "789eee5d25ca",
+    "Listen, then say the word with me.": "9f23e0b966ca",
+    "That is the higher note.": "bc860eefb9a0",
+    "That is the lower note.": "3cf1f2d7ccde",
+    "You played every beat!": "371abaadc71b",
+    "Listen to the three steady beats. Then tap the drum three times.": "02c35cfdafcf",
+    "Listen to the two notes. Which one sounds higher?": "1147064dbe9f",
+    "Listen to the two notes. Which one sounds lower?": "23c3434929e0",
+    "Listen to the four steady beats. Then tap the drum four times.": "28f954303320",
+    "Let’s trace the letter A. Start at the colored dot.": "309ea1ce0797",
+    "Let’s trace the letter L. Start at the colored dot.": "045effd731b6",
+    "Let’s trace the letter U. Start at the colored dot.": "e66b208153af",
+    "Let’s trace the letter N. Start at the colored dot.": "72db72f47913",
+    "Which picture starts like sun?": "28a561e6d6de",
+    "Say sun and sock slowly. Listen to the first sound.": "04ea7364efd3",
+    "Bee": "a52f5b9f1c72",
+    "Sock": "18d29b4f43bb",
+    "Moon": "f09c85c4fac9",
+    "Which picture starts like moon?": "e7e2ea390598",
+    "Listen to moon and mouse. They start the same way.": "0c136b10679d",
+    "Mouse": "c166749d729d",
+    "Cat": "76fbf48d59e4",
+    "Dog": "25ab36a49478",
+    "Which picture starts like fish?": "9f8b120d9fae",
+    "Stretch the first sound in fish and fox.": "abdd55d554d7",
+    "Bus": "236a21296218",
+    "Duck": "b371cf2776d9",
+    "Fox": "cddf8f20485e",
+    "Find the word cat.": "464d2f71de26",
+    "Cat starts like cup and ends like hat.": "0f39ca6f6811",
+    "Find the word sun.": "5075eb59092f",
+    "Sun starts like sock and ends like run.": "e2f23de73184",
+    "Count the berries. How many?": "151e979ffacb",
+    "Touch and count each berry one time.": "36dcba999f40",
+    "What number comes after 14?": "031c7e7208ec",
+    "Count with me. Twelve, thirteen, fourteen, fifteen.": "9257aee47150",
+    "Two apples and one more. How many altogether?": "8c9d88c11e4f",
+    "Hold up two fingers, then add one more.": "894c581f6fdc",
+    "What comes next in the pattern?": "c32f8dedd42f",
+    "Say it with me. Strawberry, lemon, lemon. Strawberry, lemon…": "e1bfbf0d596f",
+    "Strawberry": "bc25ae37a1ab",
+    "Banana": "ab5d350b7469",
+    "Lemon": "7d0d04fc664e",
+    "Which number finishes our count to 20?": "42e5c843a299",
+    "Count with me. Seventeen, eighteen, nineteen, twenty.": "57d1e511e185",
+    "Three stars and two more. How many altogether?": "90a3b8697707",
+    "Try three fingers on one hand and two on the other.": "176451137eb6",
+    "Hola": "a59dc8b8bc65",
+    "Rojo": "379f931019f2",
+    "Azul": "b9cc9cab9f2b",
+    "Amarillo": "e2bf17412548",
+    "Gracias": "fb58bad9a33f",
+    "Where does a fish live?": "be11564b8bc5",
+    "Think about where a fish can swim.": "3bf9342f4a14",
+    "Tree": "53c6b1dc6dfa",
+    "Water": "f59c437c5e12",
+    "House": "1e781ddf8aa7",
+    "What can you use to stay dry in the rain?": "9f1e7d704d62",
+    "What could you hold over your head to block the rain?": "a19888090310",
+    "Umbrella": "1c7e7e81bf8a",
+    "Glasses": "154f6194b2c8",
+    "Gloves": "eb9375cbe833",
+    "What helps a plant grow?": "a19fb6c5f9eb",
+    "Think about what you pour on a plant.": "5e31ddaa3d86",
+    "Teddy bear": "4c0504fed2c0",
+    "Which animal hatches from an egg?": "d887424d8653",
+    "Think of the baby bird that goes peep, peep.": "4c4b9dc896d8",
+    "Puppy": "e7e33a28ac8a",
+    "Chick": "617f644ab0de",
+    "Kitten": "bb84dc97a5c2",
+    "What could you wear to keep warm in the snow?": "28569d9ce28b",
+    "Look for something warm with long sleeves.": "5908cf59c6d2",
+    "Coat": "b6f45d30b9a0",
+    "Sandals": "42c210f1a7b7",
+    "Swimsuit": "cc542c79ff2c",
+    "Choose a game to play.": "e80d51a637db"
+  }
+}
