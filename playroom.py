@@ -61,6 +61,8 @@ def load_content(path: Path) -> Catalog:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", game.id) or game.id in seen:
             raise ValueError(f"Invalid or duplicate activity ID: {game.id!r}")
         seen.add(game.id)
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", game.theme):
+            raise ValueError(f"{game.title}: invalid theme class")
         if game.kind not in {"quiz", "trace", "spanish", "music"} or not game.rounds:
             raise ValueError(f"{game.title}: unsupported activity type or empty rounds")
 
@@ -78,12 +80,14 @@ def load_content(path: Path) -> Catalog:
                     raise ValueError(f"{location}: a stroke must cover a distance")
             elif game.kind == "music":
                 if "beats" in entry:
-                    if type(entry["beats"]) is not int or entry["beats"] < 1:
+                    if type(entry["beats"]) is not int or not 1 <= entry["beats"] <= 16:
                         raise ValueError(f"{location}: invalid beat count")
                 else:
                     notes = entry["notes"]
-                    if len(notes) != 2 or any(not 20 <= note <= 20_000 for note in notes):
+                    if len(notes) != 2 or any(type(note) not in (int, float) or not 20 <= note <= 20_000 for note in notes):
                         raise ValueError(f"{location}: expected two playable notes")
+                    if notes[0] == notes[1]:
+                        raise ValueError(f"{location}: pitches must be distinct")
                     validate_answer(entry["answer"], len(notes), location)
             elif game.kind == "quiz" or "options" in entry:
                 if len(entry["options"]) < 2:
