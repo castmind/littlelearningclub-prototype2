@@ -28,7 +28,13 @@ function speak(line) {
   const request = voiceRequest;
   const fallback = () => {
     if (request !== voiceRequest || !window.speechSynthesis) return;
+    // Do not send learner-facing text to a remote speech service.
+    const voice = window.speechSynthesis.getVoices().find(candidate =>
+      candidate.localService && candidate.lang.toLowerCase() === line.language.toLowerCase()
+    );
+    if (!voice) return; // Written instructions remain available.
     const utterance = new SpeechSynthesisUtterance(line.text);
+    utterance.voice = voice;
     utterance.lang = line.language;
     utterance.rate = 0.82;
     window.speechSynthesis.speak(utterance);
@@ -95,6 +101,8 @@ async function showView(path, narrate = true) {
     loadError.textContent = 'Please try opening the activity again.';
     loadError.hidden = false;
     console.warn('Unable to open activity.', error);
+  } finally {
+    if (pending === request) pending = undefined;
   }
 }
 
