@@ -55,3 +55,13 @@ Software checks establish whether the controls, feedback, audio, and offline scr
 ## Independent reproduction
 
 Open the second music round in `content.json`. Predict the correct response from the frequencies, then follow the round through `music_screen` in `playroom.py` and `bindMusic` in `music.js`. Reverse the frequency order and adjust the answer index in a local copy. Verify both the retry and success paths before committing a content change.
+
+## Catalog quality and evaluation
+
+Music rounds now reject indistinguishable pitches, non-numeric frequencies and beat counts outside 1–16. The cap is a defensive authoring limit, not an evidence-based developmental threshold. Existing activities use three or four beats. Speech synthesis fallback uses only browser-reported local voices; text remains available if none match.
+
+### Formative evaluation protocol (proposed)
+
+Use synthetic examples for software tests. In a caregiver-facilitated session, offer a choice to pause or stop, then present one familiar task and one novel transfer task. Record only anonymous aggregate observations outside the application: independent response, response after a hint, or not observed. Do not equate completion with mastery. Review accessibility with keyboard, touch and assistive technology; note barriers separately from learner performance. No learner study or learning outcome is claimed.
+
+The application is a deterministic Python/browser prototype, not a runtime LLM tutor. AI-assisted development and instructional prompt design should be documented separately from the software's execution path.
